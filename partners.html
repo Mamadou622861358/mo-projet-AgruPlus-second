@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partenaires - AgriConnect</title>
+    <link rel="stylesheet" href="styles/partners.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-logo">
+                <a href="index.html">AgriConnect</a>
+            </div>
+            <div class="nav-links">
+                <a href="marketplace.html">Marché</a>
+                <a href="weather.html">Météo</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html">Connexion</a>
+                <a href="register.html" class="register-btn">Inscription</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="partners-container">
+        <section class="partners-header">
+            <h1>Nos Partenaires</h1>
+            <p>Ensemble pour une agriculture durable et innovante</p>
+        </section>
+
+        <section class="partners-categories">
+            <button class="category-btn active" data-category="all">Tous</button>
+            <button class="category-btn" data-category="institutions">Institutions</button>
+            <button class="category-btn" data-category="cooperatives">Coopératives</button>
+            <button class="category-btn" data-category="suppliers">Fournisseurs</button>
+            <button class="category-btn" data-category="research">Recherche</button>
+        </section>
+
+        <section class="partners-grid">
+            <article class="partner-card" data-category="institutions">
+                <div class="partner-logo">
+                    <img src="assets/images/ministry-agri.svg" alt="Ministère de l'Agriculture">
+                </div>
+                <div class="partner-content">
+                    <h3>Ministère de l'Agriculture</h3>
+                    <p>Partenaire institutionnel soutenant le développement de l'agriculture durable.</p>
+                    <a href="#" class="partner-link">En savoir plus</a>
+                </div>
+            </article>
+
+            <article class="partner-card" data-category="cooperatives">
+                <div class="partner-logo">
+                    <img src="assets/images/bio-coop.svg" alt="Bio Coopérative">
+                </div>
+                <div class="partner-content">
+                    <h3>Bio Coopérative France</h3>
+                    <p>Réseau de coopératives agricoles biologiques engagées dans une démarche durable.</p>
+                    <a href="#" class="partner-link">En savoir plus</a>
+                </div>
+            </article>
+
+            <article class="partner-card" data-category="suppliers">
+                <div class="partner-logo">
+                    <img src="assets/images/eco-seeds.svg" alt="Eco Seeds">
+                </div>
+                <div class="partner-content">
+                    <h3>Eco Seeds</h3>
+                    <p>Fournisseur leader de semences biologiques et de matériel agricole écologique.</p>
+                    <a href="#" class="partner-link">En savoir plus</a>
+                </div>
+            </article>
+        </section>
+
+        <section class="become-partner">
+            <div class="partner-proposal">
+                <h2>Devenez Partenaire</h2>
+                <p>Rejoignez notre réseau et participez à la transformation de l'agriculture</p>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <h4>Visibilité</h4>
+                        <p>Accédez à une communauté engagée d'agriculteurs et d'acheteurs</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h4>Innovation</h4>
+                        <p>Participez au développement de solutions agricoles durables</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h4>Réseau</h4>
+                        <p>Connectez-vous avec des acteurs clés du secteur agricole</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h4>Impact</h4>
+                        <p>Contribuez à la transition vers une agriculture plus durable</p>
+                    </div>
+                </div>
+                <a href="#" class="cta-button">Devenir Partenaire</a>
+            </div>
+        </section>
+
+        <section class="testimonials-section">
+            <h2>Ils nous font confiance</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-slide">
+                    <blockquote>
+                        "Notre partenariat avec AgriConnect nous a permis d'atteindre de nouveaux marchés et de développer notre réseau de distribution."
+                    </blockquote>
+                    <cite>Marie Dubois, Directrice Bio Coopérative France</cite>
+                </div>
+                <div class="testimonial-slide">
+                    <blockquote>
+                        "Une collaboration fructueuse qui contribue à l'innovation dans le secteur agricole."
+                    </blockquote>
+                    <cite>Pierre Martin, Responsable Eco Seeds</cite>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-content">
+                <h2>Contactez-nous</h2>
+                <p>Vous souhaitez en savoir plus sur nos programmes de partenariat ?</p>
+                <form id="partner-contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nom de l'entreprise" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email professionnel" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Type de partenariat</option>
+                            <option value="institutional">Institutionnel</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="technical">Technique</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Votre message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À propos</h3>
+                <a href="about.html">Notre histoire</a>
+                <a href="contact.html">Nous contacter</a>
+            </div>
+            <div class="footer-section">
+                <h3>Légal</h3>
+                <a href="terms.html">Conditions d'utilisation</a>
+                <a href="privacy.html">Politique de confidentialité</a>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgriConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/partners.js"></script>
+    <script src="scripts/navigation.js"></script>
+</body>
+</html>

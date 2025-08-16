@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ressources - AgriConnect</title>
+    <link rel="stylesheet" href="styles/resources.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-logo">
+                <a href="index.html">AgriConnect</a>
+            </div>
+            <div class="nav-links">
+                <a href="marketplace.html">Marché</a>
+                <a href="weather.html">Météo</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html">Connexion</a>
+                <a href="register.html" class="register-btn">Inscription</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="resources-container">
+        <section class="resources-header">
+            <h1>Ressources Éducatives</h1>
+            <p>Guides, tutoriels et conseils pour une agriculture durable</p>
+            <div class="search-container">
+                <input type="text" id="resource-search" placeholder="Rechercher une ressource...">
+            </div>
+        </section>
+
+        <section class="resources-categories">
+            <button class="category-btn active" data-category="all">Tout</button>
+            <button class="category-btn" data-category="guides">Guides Pratiques</button>
+            <button class="category-btn" data-category="tutorials">Tutoriels</button>
+            <button class="category-btn" data-category="tools">Outils</button>
+            <button class="category-btn" data-category="research">Recherches</button>
+        </section>
+
+        <section class="resources-grid">
+            <article class="resource-card" data-category="guides">
+                <div class="resource-image">
+                    <img src="assets/images/sustainable-farming.jpg" alt="Agriculture durable">
+                </div>
+                <div class="resource-content">
+                    <h3>Guide de l'Agriculture Durable</h3>
+                    <p class="resource-description">Découvrez les principes fondamentaux de l'agriculture durable et comment les appliquer à votre exploitation.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Guide PDF</span>
+                        <span class="resource-duration">45 min de lecture</span>
+                    </div>
+                    <a href="#" class="resource-link">Télécharger le Guide</a>
+                </div>
+            </article>
+
+            <article class="resource-card" data-category="tutorials">
+                <div class="resource-image">
+                    <img src="assets/images/organic-certification.jpg" alt="Certification bio">
+                </div>
+                <div class="resource-content">
+                    <h3>Obtenir sa Certification Bio</h3>
+                    <p class="resource-description">Un guide étape par étape pour obtenir votre certification biologique et valoriser votre production.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Tutoriel Vidéo</span>
+                        <span class="resource-duration">30 min</span>
+                    </div>
+                    <a href="#" class="resource-link">Voir le Tutoriel</a>
+                </div>
+            </article>
+
+            <article class="resource-card" data-category="tools">
+                <div class="resource-image">
+                    <img src="assets/images/farm-planning.jpg" alt="Planification agricole">
+                </div>
+                <div class="resource-content">
+                    <h3>Outils de Planification Agricole</h3>
+                    <p class="resource-description">Découvrez nos outils pour optimiser votre planning de culture et votre gestion des ressources.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Outils Excel</span>
+                        <span class="resource-format">Compatible tous systèmes</span>
+                    </div>
+                    <a href="#" class="resource-link">Accéder aux Outils</a>
+                </div>
+            </article>
+        </section>
+
+        <section class="featured-resource">
+            <div class="featured-content">
+                <h2>Guide Spécial : Transition Écologique</h2>
+                <p>Un guide complet pour transformer votre exploitation en un modèle d'agriculture durable et rentable.</p>
+                <ul class="featured-highlights">
+                    <li>Techniques d'agriculture régénérative</li>
+                    <li>Gestion de l'eau et des ressources</li>
+                    <li>Certification et labels écologiques</li>
+                    <li>Études de cas et témoignages</li>
+                </ul>
+                <a href="#" class="featured-btn">Télécharger le Guide Gratuit</a>
+            </div>
+            <div class="featured-image">
+                <img src="assets/images/eco-transition.jpg" alt="Transition écologique">
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="newsletter-content">
+                <h2>Restez Informé</h2>
+                <p>Recevez nos dernières ressources et actualités directement dans votre boîte mail</p>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" placeholder="Votre adresse email" required>
+                    <button type="submit">S'abonner</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À propos</h3>
+                <a href="about.html">Notre histoire</a>
+                <a href="contact.html">Nous contacter</a>
+            </div>
+            <div class="footer-section">
+                <h3>Légal</h3>
+                <a href="terms.html">Conditions d'utilisation</a>
+                <a href="privacy.html">Politique de confidentialité</a>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgriConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/resources.js"></script>
+    <script src="scripts/navigation.js"></script>
+</body>
+</html>

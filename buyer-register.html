@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Acheteur - AgroConnect</title>
+    <link rel="stylesheet" href="styles/buyer-register.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html"><h1>AgroConnect</h1></a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="register-container">
+        <div class="register-card">
+            <h2>Créer un compte Acheteur</h2>
+
+            <form class="register-form" id="buyerRegisterForm">
+                <div class="form-section">
+                    <h3>Informations de l'entreprise</h3>
+                    <div class="form-group">
+                        <label for="company-name">Nom de l'entreprise*</label>
+                        <input type="text" id="company-name" name="companyName" required
+                               minlength="2" maxlength="100"
+                               placeholder="Nom de votre entreprise">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="business-type">Type d'activité*</label>
+                        <select id="business-type" name="businessType" required>
+                            <option value="">Sélectionnez votre type d'activité</option>
+                            <option value="distributor">Distributeur</option>
+                            <option value="processor">Transformateur</option>
+                            <option value="exporter">Exportateur</option>
+                            <option value="retailer">Détaillant</option>
+                            <option value="other">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registration-number">Numéro d'immatriculation*</label>
+                        <input type="text" id="registration-number" name="registrationNumber" required
+                               placeholder="RCCM ou numéro d'identification fiscale">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Coordonnées</h3>
+                    <div class="form-group">
+                        <label for="contact-name">Nom du contact principal*</label>
+                        <input type="text" id="contact-name" name="contactName" required
+                               minlength="2" maxlength="50"
+                               placeholder="Nom complet du responsable">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email professionnel*</label>
+                        <input type="email" id="email" name="email" required
+                               placeholder="exemple@entreprise.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Téléphone professionnel*</label>
+                        <input type="tel" id="phone" name="phone" required
+                               pattern="^\+224[0-9]{8}$"
+                               placeholder="+224XXXXXXXX">
+                        <small>Format: +224XXXXXXXX</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Adresse de l'entreprise*</label>
+                        <textarea id="address" name="address" required
+                                  placeholder="Adresse complète de l'entreprise"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Sécurité</h3>
+                    <div class="form-group">
+                        <label for="password">Mot de passe*</label>
+                        <div class="password-input">
+                            <input type="password" id="password" name="password" required
+                                   minlength="8">
+                            <button type="button" class="toggle-password" aria-label="Afficher/Masquer le mot de passe">
+                                👁️
+                            </button>
+                        </div>
+                        <small>Minimum 8 caractères, incluant majuscules, minuscules et chiffres</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Confirmer le mot de passe*</label>
+                        <div class="password-input">
+                            <input type="password" id="confirm-password" name="confirmPassword" required>
+                            <button type="button" class="toggle-password" aria-label="Afficher/Masquer le mot de passe">
+                                👁️
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <div class="form-group terms">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="terms" required>
+                            <span>J'accepte les <a href="terms.html">conditions d'utilisation</a> et la 
+                                  <a href="privacy.html">politique de confidentialité</a>*</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-register">Créer mon compte</button>
+            </form>
+
+            <div class="register-footer">
+                <p>Déjà inscrit?</p>
+                <a href="buyer-login.html" class="btn-login">Se connecter</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AgroConnect</h4>
+                <p>Connecter les agriculteurs aux opportunités</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Conditions d'utilisation</a></li>
+                    <li><a href="privacy.html">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgroConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/buyer-register.js"></script>
+</body>
+</html>

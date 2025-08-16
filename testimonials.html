@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Témoignages - AgriConnect</title>
+    <link rel="stylesheet" href="styles/testimonials.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-logo">
+                <a href="index.html">AgriConnect</a>
+            </div>
+            <div class="nav-links">
+                <a href="marketplace.html">Marché</a>
+                <a href="weather.html">Météo</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html">Connexion</a>
+                <a href="register.html" class="register-btn">Inscription</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="testimonials-container">
+        <section class="testimonials-header">
+            <h1>Témoignages</h1>
+            <p>Découvrez les expériences de nos utilisateurs</p>
+        </section>
+
+        <section class="testimonials-filter">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="farmer">Agriculteurs</button>
+            <button class="filter-btn" data-filter="buyer">Acheteurs</button>
+            <button class="filter-btn" data-filter="success">Success Stories</button>
+        </section>
+
+        <section class="testimonials-grid">
+            <article class="testimonial-card" data-category="farmer">
+                <div class="testimonial-image">
+                    <img src="assets/images/farmer1.jpg" alt="Portrait de Jean">
+                </div>
+                <div class="testimonial-content">
+                    <h3>Jean Dupont</h3>
+                    <p class="testimonial-role">Agriculteur Bio</p>
+                    <p class="testimonial-text">"Grâce à AgriConnect, j'ai pu développer ma clientèle et vendre mes produits bio directement aux consommateurs. La plateforme est intuitive et m'aide à gérer efficacement mes ventes."</p>
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="testimonial-card" data-category="buyer">
+                <div class="testimonial-image">
+                    <img src="assets/images/buyer1.jpg" alt="Portrait de Marie">
+                </div>
+                <div class="testimonial-content">
+                    <h3>Marie Laurent</h3>
+                    <p class="testimonial-role">Restauratrice</p>
+                    <p class="testimonial-text">"Je trouve facilement des produits locaux de qualité pour mon restaurant. Le contact direct avec les agriculteurs me permet de garantir la fraîcheur et la qualité à mes clients."</p>
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="testimonial-card" data-category="success">
+                <div class="testimonial-image">
+                    <img src="assets/images/success1.jpg" alt="Portrait de Pierre">
+                </div>
+                <div class="testimonial-content">
+                    <h3>Pierre Martin</h3>
+                    <p class="testimonial-role">Producteur Maraîcher</p>
+                    <p class="testimonial-text">"En un an, j'ai augmenté mes ventes de 50% et créé un réseau fidèle de clients. AgriConnect m'a permis de digitaliser mon activité et de toucher une nouvelle clientèle."</p>
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="share-story">
+            <h2>Partagez votre expérience</h2>
+            <p>Votre histoire peut inspirer d'autres utilisateurs</p>
+            <form id="testimonial-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Votre nom" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="">Sélectionnez votre rôle</option>
+                        <option value="farmer">Agriculteur</option>
+                        <option value="buyer">Acheteur</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Partagez votre expérience..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Votre note :</label>
+                    <div class="rating-input">
+                        <input type="radio" id="star5" name="rating" value="5">
+                        <label for="star5">★</label>
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4">★</label>
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3">★</label>
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2">★</label>
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1">★</label>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Partager mon témoignage</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À propos</h3>
+                <a href="about.html">Notre histoire</a>
+                <a href="contact.html">Nous contacter</a>
+            </div>
+            <div class="footer-section">
+                <h3>Légal</h3>
+                <a href="terms.html">Conditions d'utilisation</a>
+                <a href="privacy.html">Politique de confidentialité</a>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgriConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/testimonials.js"></script>
+    <script src="scripts/navigation.js"></script>
+</body>
+</html>

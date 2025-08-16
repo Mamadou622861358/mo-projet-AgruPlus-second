@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Agricole - Actualités et Conseils</title>
+    <link rel="stylesheet" href="styles/blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">AgriConnect</a>
+            </div>
+            <div class="nav-links">
+                <a href="marketplace.html">Marché</a>
+                <a href="weather.html">Météo</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="user-actions">
+                <a href="profile.html" class="profile-link">
+                    <i class="fas fa-user"></i>
+                </a>
+                <a href="#" class="notifications" id="notificationsBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-count">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="blog-header">
+            <h1>Blog Agricole</h1>
+            <p>Découvrez nos derniers articles, conseils et actualités sur l'agriculture durable</p>
+        </section>
+
+        <section class="blog-categories">
+            <button class="category-btn active" data-category="all">Tous</button>
+            <button class="category-btn" data-category="actualites">Actualités</button>
+            <button class="category-btn" data-category="conseils">Conseils</button>
+            <button class="category-btn" data-category="techniques">Techniques</button>
+            <button class="category-btn" data-category="innovations">Innovations</button>
+        </section>
+
+        <section class="blog-search">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Rechercher un article...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+        </section>
+
+        <section class="featured-posts">
+            <h2>Articles à la Une</h2>
+            <div class="featured-grid">
+                <article class="featured-post">
+                    <img src="images/agriculture-bio.jpg" alt="Agriculture biologique">
+                    <div class="post-content">
+                        <span class="category">Actualités</span>
+                        <h3>L'essor de l'agriculture biologique en 2024</h3>
+                        <p>Découvrez les dernières tendances et statistiques sur l'agriculture biologique...</p>
+                        <a href="#" class="read-more">Lire la suite</a>
+                    </div>
+                </article>
+                <!-- Plus d'articles à la une -->
+            </div>
+        </section>
+
+        <section class="recent-posts">
+            <h2>Articles Récents</h2>
+            <div class="posts-grid" id="postsContainer">
+                <!-- Les articles seront chargés dynamiquement ici -->
+            </div>
+        </section>
+
+        <div class="pagination">
+            <button id="prevPage" disabled><i class="fas fa-chevron-left"></i></button>
+            <span id="currentPage">Page 1</span>
+            <button id="nextPage"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </main>
+
+    <aside class="newsletter-signup">
+        <h3>Restez informé</h3>
+        <p>Inscrivez-vous à notre newsletter pour recevoir nos derniers articles et conseils</p>
+        <form id="newsletterForm">
+            <input type="email" placeholder="Votre adresse email" required>
+            <button type="submit">S'inscrire</button>
+        </form>
+    </aside>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>À propos</h4>
+                <p>AgriConnect est votre plateforme de référence pour l'agriculture durable et connectée.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="marketplace.html">Marché</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgriConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/blog.js"></script>
+    <script src="scripts/notifications.js"></script>
+</body>
+</html>

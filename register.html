@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - AgroConnect</title>
+    <link rel="stylesheet" href="styles/register.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html"><h1>AgroConnect</h1></a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="register-container">
+        <div class="type-selection">
+            <button class="type-btn active" data-type="farmer">Agriculteur</button>
+            <button class="type-btn" data-type="buyer">Acheteur</button>
+        </div>
+
+        <div class="register-card">
+            <h2>Créer un compte</h2>
+
+            <!-- Formulaire pour les agriculteurs -->
+            <form class="register-form" id="farmerForm">
+                <div class="form-section">
+                    <h3>Informations personnelles</h3>
+                    <div class="form-group">
+                        <label for="fullname">Nom complet*</label>
+                        <input type="text" id="fullname" name="fullname" required
+                               minlength="2" maxlength="50"
+                               placeholder="Votre nom complet">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Numéro de téléphone*</label>
+                        <input type="tel" id="phone" name="phone" required
+                               pattern="^\+224[0-9]{8}$"
+                               placeholder="+224XXXXXXXX">
+                        <small>Format: +224XXXXXXXX</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Adresse email (facultatif)</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="exemple@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Localisation*</label>
+                        <select id="location" name="location" required>
+                            <option value="">Sélectionnez votre région</option>
+                            <option value="conakry">Conakry</option>
+                            <option value="boke">Boké</option>
+                            <option value="kindia">Kindia</option>
+                            <option value="mamou">Mamou</option>
+                            <option value="labe">Labé</option>
+                            <option value="kankan">Kankan</option>
+                            <option value="faranah">Faranah</option>
+                            <option value="nzerekore">N'Zérékoré</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Informations agricoles</h3>
+                    <div class="form-group">
+                        <label for="farm-size">Taille de l'exploitation (hectares)*</label>
+                        <input type="number" id="farm-size" name="farm-size" min="0" step="0.5" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="products">Types de produits cultivés*</label>
+                        <select id="products" name="products[]" multiple required>
+                            <option value="cereals">Céréales</option>
+                            <option value="vegetables">Légumes</option>
+                            <option value="fruits">Fruits</option>
+                            <option value="tubers">Tubercules</option>
+                            <option value="other">Autres</option>
+                        </select>
+                        <small>Maintenez Ctrl pour sélectionner plusieurs options</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="certification">Certifications (facultatif)</label>
+                        <input type="text" id="certification" name="certification"
+                               placeholder="Ex: Bio, Commerce équitable...">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Sécurité</h3>
+                    <div class="form-group">
+                        <label for="password">Mot de passe*</label>
+                        <div class="password-input">
+                            <input type="password" id="password" name="password" required
+                                   minlength="8">
+                            <button type="button" class="toggle-password" aria-label="Afficher/Masquer le mot de passe">
+                                👁️
+                            </button>
+                        </div>
+                        <small>Minimum 8 caractères</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Confirmer le mot de passe*</label>
+                        <div class="password-input">
+                            <input type="password" id="confirm-password" name="confirm-password" required>
+                            <button type="button" class="toggle-password" aria-label="Afficher/Masquer le mot de passe">
+                                👁️
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="terms">
+                    <label class="checkbox-label">
+                        <input type="checkbox" required>
+                        <span>J'accepte les <a href="terms.html">conditions d'utilisation</a> et la <a href="privacy.html">politique de confidentialité</a></span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-register">S'inscrire</button>
+            </form>
+
+            <!-- Formulaire pour les acheteurs -->
+            <form class="register-form hidden" id="buyerForm">
+                <div class="form-section">
+                    <h3>Informations de l'entreprise</h3>
+                    <div class="form-group">
+                        <label for="company-name">Nom de l'entreprise*</label>
+                        <input type="text" id="company-name" name="company-name" required
+                               minlength="2" maxlength="100"
+                               placeholder="Nom de votre entreprise">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="business-type">Type d'activité*</label>
+                        <select id="business-type" name="business-type" required>
+                            <option value="">Sélectionnez votre type d'activité</option>
+                            <option value="distributor">Distributeur</option>
+                            <option value="processor">Transformateur</option>
+                            <option value="exporter">Exportateur</option>
+                            <option value="retailer">Détaillant</option>
+                            <option value="other">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="business-email">Email professionnel*</label>
+                        <input type="email" id="business-email" name="business-email" required
+                               placeholder="contact@entreprise.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="business-phone">Téléphone professionnel*</label>
+                        <input type="tel" id="business-phone" name="business-phone" required
+                               pattern="^\+224[0-9]{8}$"
+                               placeholder="+224XXXXXXXX">
+                        <small>Format: +224XXXXXXXX</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="business-location">Localisation*</label>
+                        <select id="business-location" name="business-location" required>
+                            <option value="">Sélectionnez votre région</option>
+                            <option value="conakry">Conakry</option>
+                            <option value="boke">Boké</option>
+                            <option value="kindia">Kindia</option>
+                            <option value="mamou">Mamou</option>
+                            <option value="labe">Labé</option>
+                            <option value="kankan">Kankan</option>
+                            <option value="faranah">Faranah</option>
+                            <option value="nzerekore">N'Zérékoré</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Informations d'achat</h3>
+                    <div class="form-group">
+                        <label for="purchase-products">Produits d'intérêt*</label>
+                        <select id="purchase-products" name="purchase-products[]" multiple required>
+                            <option value="cereals">Céréales</option>
+                            <option value="vegetables">Légumes</option>
+                            <option value="fruits">Fruits</option>
+                            <option value="tubers">Tubercules</option>
+                            <option value="other">Autres</option>
+                        </select>
+                        <small>Maintenez Ctrl pour sélectionner plusieurs options</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="purchase-volume">Volume d'achat mensuel estimé (tonnes)*</label>
+                        <input type="number" id="purchase-volume" name="purchase-volume" min="0" step="0.1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="certifications-required">Certifications requises (facultatif)</label>
+                        <input type="text" id="certifications-required" name="certifications-required"
+                               placeholder="Ex: Bio, Commerce équitable...">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Sécurité</h3>
+                    <div class="form-group">
+                        <label for="buyer-password">Mot de passe*</label>
+                        <div class="password-input">
+                            <input type="password" id="buyer-password" name="buyer-password" required
+                                   minlength="8">
+                            <button type="button" class="toggle-password" aria-label="Afficher/Masquer le mot de passe">
+                                👁️
+                            </button>
+                        </div>
+                        <small>Minimum 8 caractères</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="buyer-confirm-password">Confirmer le mot de passe*</label>
+                        <div class="password-input">
+                            <input type="password" id="buyer-confirm-password" name="buyer-confirm-password" required>
+                            <button type="button" class="toggle-password" aria-label="Afficher/Masquer le mot de passe">
+                                👁️
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="terms">
+                    <label class="checkbox-label">
+                        <input type="checkbox" required>
+                        <span>J'accepte les <a href="terms.html">conditions d'utilisation</a> et la <a href="privacy.html">politique de confidentialité</a></span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-register">S'inscrire</button>
+            </form>
+
+            <div class="register-footer">
+                <p>Déjà inscrit ?</p>
+                <a href="login.html" class="btn-login">Se connecter</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AgroConnect</h4>
+                <p>Connecter les agriculteurs aux opportunités</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Conditions d'utilisation</a></li>
+                    <li><a href="privacy.html">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgroConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/navigation.js"></script>
+    <script src="scripts/register.js"></script>
+</body>
+</html>

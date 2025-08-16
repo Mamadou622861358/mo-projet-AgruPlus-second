@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendrier Agricole - AgriConnect</title>
+    <link rel="stylesheet" href="styles/calendar.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-logo">
+                <a href="index.html">AgriConnect</a>
+            </div>
+            <div class="nav-links">
+                <a href="marketplace.html">Marché</a>
+                <a href="weather.html">Météo</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html">Connexion</a>
+                <a href="register.html" class="register-btn">Inscription</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="calendar-container">
+        <section class="calendar-header">
+            <h1>Calendrier Agricole</h1>
+            <p>Planifiez vos activités agricoles tout au long de l'année</p>
+        </section>
+
+        <section class="calendar-controls">
+            <div class="calendar-navigation">
+                <button id="prev-month" class="nav-btn">&lt;</button>
+                <h2 id="current-month">Janvier 2024</h2>
+                <button id="next-month" class="nav-btn">&gt;</button>
+            </div>
+            <div class="view-controls">
+                <button class="view-btn active" data-view="month">Mois</button>
+                <button class="view-btn" data-view="week">Semaine</button>
+                <button class="view-btn" data-view="day">Jour</button>
+            </div>
+        </section>
+
+        <section class="calendar-main">
+            <div class="calendar-sidebar">
+                <div class="task-categories">
+                    <h3>Catégories</h3>
+                    <div class="category-item">
+                        <span class="category-color" style="background-color: #4CAF50;"></span>
+                        <span>Semis</span>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-color" style="background-color: #2196F3;"></span>
+                        <span>Irrigation</span>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-color" style="background-color: #FFC107;"></span>
+                        <span>Récolte</span>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-color" style="background-color: #9C27B0;"></span>
+                        <span>Maintenance</span>
+                    </div>
+                </div>
+
+                <div class="upcoming-tasks">
+                    <h3>Tâches à venir</h3>
+                    <div class="task-list">
+                        <!-- Les tâches seront ajoutées dynamiquement ici -->
+                    </div>
+                </div>
+
+                <button id="add-task" class="add-task-btn">+ Nouvelle Tâche</button>
+            </div>
+
+            <div class="calendar-grid">
+                <div class="calendar-days">
+                    <div class="day-header">Lun</div>
+                    <div class="day-header">Mar</div>
+                    <div class="day-header">Mer</div>
+                    <div class="day-header">Jeu</div>
+                    <div class="day-header">Ven</div>
+                    <div class="day-header">Sam</div>
+                    <div class="day-header">Dim</div>
+                </div>
+                <div id="calendar-body" class="calendar-body">
+                    <!-- Les jours seront ajoutés dynamiquement ici -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal pour ajouter/éditer une tâche -->
+        <div id="task-modal" class="modal">
+            <div class="modal-content">
+                <h3>Nouvelle Tâche</h3>
+                <form id="task-form">
+                    <div class="form-group">
+                        <label>Titre</label>
+                        <input type="text" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Catégorie</label>
+                        <select name="category" required>
+                            <option value="semis">Semis</option>
+                            <option value="irrigation">Irrigation</option>
+                            <option value="recolte">Récolte</option>
+                            <option value="maintenance">Maintenance</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Description</label>
+                        <textarea name="description"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Rappel</label>
+                        <select name="reminder">
+                            <option value="none">Aucun</option>
+                            <option value="1day">1 jour avant</option>
+                            <option value="3days">3 jours avant</option>
+                            <option value="1week">1 semaine avant</option>
+                        </select>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="cancel-btn">Annuler</button>
+                        <button type="submit" class="save-btn">Enregistrer</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À propos</h3>
+                <a href="about.html">Notre histoire</a>
+                <a href="contact.html">Nous contacter</a>
+            </div>
+            <div class="footer-section">
+                <h3>Légal</h3>
+                <a href="terms.html">Conditions d'utilisation</a>
+                <a href="privacy.html">Politique de confidentialité</a>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgriConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/calendar.js"></script>
+    <script src="scripts/navigation.js"></script>
+</body>
+</html>

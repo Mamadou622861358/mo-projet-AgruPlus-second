@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marché - AgroConnect</title>
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/marketplace.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">Agru</span>
+                    <span class="logo-plus">Plus</span>
+                </a>
+            </div>
+            <div class="nav-links">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li>
+                        <a href="#" class="active">Marché</a>
+                        <ul>
+                            <li><a href="marketplace.html" class="active">Place de marché</a></li>
+                            <li><a href="products.html">Nos produits</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">Ressources</a>
+                        <ul>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="resources.html">Documentation</a></li>
+                            <li><a href="calendar.html">Calendrier agricole</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">Communauté</a>
+                        <ul>
+                            <li><a href="testimonials.html">Témoignages</a></li>
+                            <li><a href="partners.html">Partenaires</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">À propos</a>
+                        <ul>
+                            <li><a href="about.html">Notre histoire</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="user-actions">
+                <div class="search-bar">
+                    <input type="search" placeholder="Rechercher un produit...">
+                    <button type="button" class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="login.html" class="btn-login">Connexion</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="marketplace-container">
+        <aside class="filters-sidebar">
+            <div class="filters-header">
+                <h3><i class="fas fa-filter"></i> Filtres</h3>
+                <button class="btn-reset">Réinitialiser</button>
+            </div>
+
+            <div class="filter-section">
+                <h4><i class="fas fa-tags"></i> Catégories</h4>
+                <div class="filter-options">
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="category" value="fruits">
+                        <span class="checkmark"></span>
+                        Fruits
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="category" value="legumes">
+                        <span class="checkmark"></span>
+                        Légumes
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="category" value="cereales">
+                        <span class="checkmark"></span>
+                        Céréales
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="category" value="tubercules">
+                        <span class="checkmark"></span>
+                        Tubercules
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="category" value="epices">
+                        <span class="checkmark"></span>
+                        Épices
+                    </label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h4><i class="fas fa-map-marker-alt"></i> Région</h4>
+                <div class="filter-options region-filters">
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="region" value="conakry">
+                        <span class="checkmark"></span>
+                        Conakry
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="region" value="boke">
+                        <span class="checkmark"></span>
+                        Boké
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="region" value="kindia">
+                        <span class="checkmark"></span>
+                        Kindia
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="region" value="mamou">
+                        <span class="checkmark"></span>
+                        Mamou
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="region" value="labe">
+                        <span class="checkmark"></span>
+                        Labé
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="region" value="kankan">
+                        <span class="checkmark"></span>
+                        Kankan
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="region" value="faranah">
+                        <span class="checkmark"></span>
+                        Faranah
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="region" value="nzerekore">
+                        <span class="checkmark"></span>
+                        N'Zérékoré
+                    </label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h4><i class="fas fa-coins"></i> Prix (GNF)</h4>
+                <div class="price-range">
+                    <div class="range-inputs">
+                        <input type="number" placeholder="Min" min="0" class="price-input">
+                        <span>-</span>
+                        <input type="number" placeholder="Max" min="0" class="price-input">
+                    </div>
+                    <button type="button" class="btn-apply">Appliquer</button>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h4><i class="fas fa-certificate"></i> Certifications</h4>
+                <div class="filter-options">
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="certification" value="bio">
+                        <span class="checkmark"></span>
+                        Bio
+                    </label>
+                    <label class="custom-checkbox">
+                        <input type="checkbox" name="certification" value="equitable">
+                        <span class="checkmark"></span>
+                        Commerce équitable
+                    </label>
+                </div>
+            </div>
+        </aside>
+
+        <section class="products-section">
+            <div class="products-header">
+                <div class="products-count">
+                    <h2>Produits disponibles</h2>
+                    <span class="count-badge">24 produits</span>
+                </div>
+                <div class="view-options">
+                    <button class="view-btn active" data-view="grid">
+                        <i class="fas fa-th-large"></i>
+                    </button>
+                    <button class="view-btn" data-view="list">
+                        <i class="fas fa-list"></i>
+                    </button>
+                    <div class="sort-options">
+                        <select id="sort" name="sort" class="custom-select">
+                            <option value="recent">Plus récents</option>
+                            <option value="price-asc">Prix croissant</option>
+                            <option value="price-desc">Prix décroissant</option>
+                            <option value="popular">Popularité</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Cartes produits -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/ananas.jpg" alt="Ananas frais">
+                        <span class="product-badge new">Nouveau</span>
+                        <button class="favorite-btn" aria-label="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3>Ananas Frais</h3>
+                            <span class="product-rating">
+                                <i class="fas fa-star"></i>
+                                4.5
+                            </span>
+                        </div>
+                        <p class="product-location">
+                            <i class="fas fa-map-marker-alt"></i> Kindia
+                        </p>
+                        <p class="product-description">Ananas frais et bio, cultivé sans pesticides.</p>
+                        <div class="product-meta">
+                            <div class="price-stock">
+                                <span class="product-price">15,000 GNF/kg</span>
+                                <span class="product-stock">Stock: 50 kg</span>
+                            </div>
+                            <button class="btn-add-cart">
+                                <i class="fas fa-shopping-cart"></i>
+                                Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Répéter pour d'autres produits -->
+            </div>
+
+            <div class="pagination">
+                <button class="page-btn" disabled><i class="fas fa-chevron-left"></i></button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span class="page-dots">...</span>
+                <button class="page-btn">10</button>
+                <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AgroConnect</h4>
+                <p>Connecter les agriculteurs aux opportunités</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Conditions d'utilisation</a></li>
+                    <li><a href="privacy.html">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Nous Suivre</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgroConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/marketplace.js"></script>
+</body>
+</html>

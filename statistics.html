@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistiques - AgruPlus</title>
+    <link rel="stylesheet" href="styles/statistics.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html"><h1>AgruPlus</h1></a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="marketplace.html">Marché</a>
+                <a href="products.html">Produits</a>
+                <a href="about.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="user-menu">
+                <a href="profile.html" class="user-info">
+                    <img src="images/default-avatar.png" alt="Photo de profil" class="profile-pic">
+                    <span class="username">John Doe</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="stats-container">
+        <aside class="stats-sidebar">
+            <div class="period-selector">
+                <h3>Période</h3>
+                <select id="period-filter">
+                    <option value="week">Cette semaine</option>
+                    <option value="month">Ce mois</option>
+                    <option value="quarter">Ce trimestre</option>
+                    <option value="year">Cette année</option>
+                </select>
+            </div>
+            <div class="quick-stats">
+                <div class="stat-card">
+                    <h4>Ventes totales</h4>
+                    <p class="stat-value">150.000 GNF</p>
+                    <span class="stat-trend positive">↑ 15%</span>
+                </div>
+                <div class="stat-card">
+                    <h4>Commandes</h4>
+                    <p class="stat-value">24</p>
+                    <span class="stat-trend positive">↑ 8%</span>
+                </div>
+                <div class="stat-card">
+                    <h4>Clients</h4>
+                    <p class="stat-value">18</p>
+                    <span class="stat-trend positive">↑ 12%</span>
+                </div>
+                <div class="stat-card">
+                    <h4>Produits vendus</h4>
+                    <p class="stat-value">86</p>
+                    <span class="stat-trend negative">↓ 3%</span>
+                </div>
+            </div>
+        </aside>
+
+        <div class="stats-content">
+            <div class="stats-header">
+                <h2>Tableau de bord</h2>
+                <div class="stats-actions">
+                    <button class="btn-refresh">🔄 Actualiser</button>
+                    <button class="btn-export">📥 Exporter</button>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <!-- Graphique des ventes -->
+                <div class="chart-card">
+                    <h3>Évolution des ventes</h3>
+                    <canvas id="sales-chart"></canvas>
+                </div>
+
+                <!-- Graphique des produits les plus vendus -->
+                <div class="chart-card">
+                    <h3>Produits les plus vendus</h3>
+                    <canvas id="top-products-chart"></canvas>
+                </div>
+
+                <!-- Graphique de répartition des commandes -->
+                <div class="chart-card">
+                    <h3>Statut des commandes</h3>
+                    <canvas id="orders-status-chart"></canvas>
+                </div>
+
+                <!-- Graphique des régions -->
+                <div class="chart-card">
+                    <h3>Ventes par région</h3>
+                    <canvas id="regions-chart"></canvas>
+                </div>
+            </div>
+
+            <div class="data-tables">
+                <!-- Tableau des dernières ventes -->
+                <div class="table-card">
+                    <h3>Dernières ventes</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Produit</th>
+                                <th>Client</th>
+                                <th>Montant</th>
+                                <th>Statut</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>20/03/2024</td>
+                                <td>Ananas Premium</td>
+                                <td>Marie Camara</td>
+                                <td>25.000 GNF</td>
+                                <td><span class="status delivered">Livré</span></td>
+                            </tr>
+                            <tr>
+                                <td>19/03/2024</td>
+                                <td>Oranges Bio</td>
+                                <td>Ibrahim Diallo</td>
+                                <td>15.000 GNF</td>
+                                <td><span class="status processing">En cours</span></td>
+                            </tr>
+                            <tr>
+                                <td>18/03/2024</td>
+                                <td>Mangues Kent</td>
+                                <td>Fatou Sylla</td>
+                                <td>20.000 GNF</td>
+                                <td><span class="status pending">En attente</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Tableau des meilleurs clients -->
+                <div class="table-card">
+                    <h3>Meilleurs clients</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Client</th>
+                                <th>Commandes</th>
+                                <th>Total dépensé</th>
+                                <th>Dernière commande</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Marie Camara</td>
+                                <td>8</td>
+                                <td>180.000 GNF</td>
+                                <td>20/03/2024</td>
+                            </tr>
+                            <tr>
+                                <td>Ibrahim Diallo</td>
+                                <td>6</td>
+                                <td>150.000 GNF</td>
+                                <td>19/03/2024</td>
+                            </tr>
+                            <tr>
+                                <td>Fatou Sylla</td>
+                                <td>5</td>
+                                <td>120.000 GNF</td>
+                                <td>18/03/2024</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AgruPlus</h4>
+                <p>Connecter les agriculteurs guinéens au monde</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook" title="Suivez-nous sur Facebook">👥 Facebook</a>
+                    <a href="#" aria-label="Twitter" title="Suivez-nous sur Twitter">🐦 Twitter</a>
+                    <a href="#" aria-label="Instagram" title="Suivez-nous sur Instagram">📸 Instagram</a>
+                    <a href="#" aria-label="LinkedIn" title="Suivez-nous sur LinkedIn">💼 LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="marketplace.html">Marché</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li>📍 Conakry, Guinée</li>
+                    <li>📱 +224 621-234567</li>
+                    <li>📧 contact@agruplus.com</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Légal</h4>
+                <ul>
+                    <li><a href="#">Conditions d'utilisation</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="#">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgruPlus. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/statistics.js"></script>
+</body>
+</html>

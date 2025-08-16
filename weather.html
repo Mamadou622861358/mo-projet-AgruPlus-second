@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Météo - AgroConnect</title>
+    <link rel="stylesheet" href="styles/weather.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <h1>AgroConnect</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="marketplace.html">Marché</a>
+                <a href="weather.html" class="active">Météo</a>
+                <a href="about.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="user-menu">
+                <a href="profile.html" class="user-info">
+                    <img src="assets/profile-placeholder.jpg" alt="Photo de profil" class="profile-pic">
+                    <span class="username">John Doe</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="weather-container">
+        <section class="weather-hero">
+            <h1>Prévisions Météo pour l'Agriculture</h1>
+            <p>Restez informé des conditions météorologiques pour optimiser vos activités agricoles</p>
+            <div class="location-search">
+                <input type="text" placeholder="Rechercher une localité..." id="location-input">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </section>
+
+        <section class="current-weather">
+            <div class="weather-card main-card">
+                <div class="weather-header">
+                    <h2>Météo Actuelle</h2>
+                    <span class="location">Conakry, Guinée</span>
+                </div>
+                <div class="weather-info">
+                    <div class="temperature">
+                        <span class="temp-value">28</span>°C
+                    </div>
+                    <div class="weather-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <div class="weather-details">
+                        <p class="condition">Ensoleillé</p>
+                        <p class="humidity">Humidité: 65%</p>
+                        <p class="wind">Vent: 12 km/h</p>
+                    </div>
+                </div>
+                <div class="last-updated">
+                    Dernière mise à jour: <span id="update-time">10:30</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast">
+            <h2>Prévisions sur 7 jours</h2>
+            <div class="forecast-grid">
+                <div class="forecast-card">
+                    <h3>Lundi</h3>
+                    <i class="fas fa-cloud-sun"></i>
+                    <div class="temp-range">
+                        <span class="high">29°C</span>
+                        <span class="low">22°C</span>
+                    </div>
+                    <p>Partiellement nuageux</p>
+                </div>
+                <!-- Répéter pour les autres jours -->
+            </div>
+        </section>
+
+        <section class="agricultural-insights">
+            <h2>Conseils Agricoles</h2>
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Conditions de Plantation</h3>
+                    <p>Conditions favorables pour la plantation de légumes</p>
+                </div>
+                <div class="insight-card">
+                    <i class="fas fa-tint"></i>
+                    <h3>Irrigation</h3>
+                    <p>Irrigation recommandée dans les prochaines 24h</p>
+                </div>
+                <div class="insight-card">
+                    <i class="fas fa-bug"></i>
+                    <h3>Risques Parasitaires</h3>
+                    <p>Faible risque d'infestation</p>
+                </div>
+                <div class="insight-card">
+                    <i class="fas fa-cloud-rain"></i>
+                    <h3>Précipitations</h3>
+                    <p>Prévisions de pluie pour mercredi</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="weather-alerts">
+            <h2>Alertes Météo</h2>
+            <div class="alerts-container">
+                <div class="alert warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div class="alert-content">
+                        <h3>Avertissement de Fortes Pluies</h3>
+                        <p>Fortes précipitations prévues pour jeudi. Prenez les précautions nécessaires.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>À Propos d'AgroConnect</h4>
+                <p>Connecter les agriculteurs aux opportunités.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="marketplace.html">Marché</a></li>
+                    <li><a href="weather.html">Météo</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +224 621-234567</li>
+                    <li><i class="fas fa-envelope"></i> info@agroconnect.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Conakry, Guinée</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgroConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/weather.js"></script>
+</body>
+</html>

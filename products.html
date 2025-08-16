@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des Produits - AgruPlus</title>
+    <link rel="stylesheet" href="styles/products.css">
+    <script src="scripts/products.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <h1>AgruPlus</h1>
+            </div>
+            <div class="nav-links">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li>
+                        <a href="#" class="active">Marché</a>
+                        <ul>
+                            <li><a href="marketplace.html">Place de marché</a></li>
+                            <li><a href="products.html" class="active">Nos produits</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">Ressources</a>
+                        <ul>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="resources.html">Documentation</a></li>
+                            <li><a href="calendar.html">Calendrier agricole</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">Communauté</a>
+                        <ul>
+                            <li><a href="testimonials.html">Témoignages</a></li>
+                            <li><a href="partners.html">Partenaires</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">À propos</a>
+                        <ul>
+                            <li><a href="about.html">Notre histoire</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn-login">Connexion</a>
+                <a href="register.html" class="btn-register">Inscription</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="products-container">
+        <aside class="products-sidebar">
+            <div class="user-info">
+                <div class="user-avatar">👨‍🌾</div>
+                <h3>Mamadou Diallo</h3>
+                <p>Agriculteur</p>
+                <p class="user-location">📍 Kindia</p>
+            </div>
+            <nav class="products-nav">
+                <a href="#products-list-section" class="nav-link active" data-section="products-list-section">Mes Produits</a>
+                <a href="#add-product-section" class="nav-link" data-section="add-product-section">Ajouter un Produit</a>
+                <a href="#orders-section" class="nav-link" data-section="orders-section">Commandes</a>
+                <a href="#stats-section" class="nav-link" data-section="stats-section">Statistiques</a>
+            </nav>
+        </aside>
+
+        <section class="products-main">
+            <section id="products-list-section" class="content-section">
+                <div class="products-header">
+                    <h2>Mes Produits</h2>
+                </div>
+
+            <div class="products-filters">
+                <div class="search-bar">
+                    <input type="search" placeholder="Rechercher un produit...">
+                    <button type="button" class="search-btn">🔍</button>
+                </div>
+                <div class="filter-options">
+                    <select name="status" id="status-filter">
+                        <option value="all">Tous les statuts</option>
+                        <option value="active">Actif</option>
+                        <option value="pending">En attente</option>
+                        <option value="sold">Vendu</option>
+                    </select>
+                    <select name="sort" id="sort-filter">
+                        <option value="recent">Plus récents</option>
+                        <option value="oldest">Plus anciens</option>
+                        <option value="price-high">Prix décroissant</option>
+                        <option value="price-low">Prix croissant</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-list">
+                <!-- Exemple de produit -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/products/ananas.jpg" alt="Ananas">
+                        <span class="status-badge active">Actif</span>
+                    </div>
+                    <div class="product-details">
+                        <h3>Ananas Frais</h3>
+                        <p class="product-description">Ananas frais et bio, cultivé sans pesticides.</p>
+                        <div class="product-meta">
+                            <span class="product-price">15,000 GNF/kg</span>
+                            <span class="product-stock">Stock: 50 kg</span>
+                        </div>
+                        <div class="product-stats">
+                            <span>👁️ 150 vues</span>
+                            <span>🛒 10 commandes</span>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-edit">Modifier</button>
+                        <button class="btn-delete">Supprimer</button>
+                    </div>
+                </div>
+
+                <!-- Produit en attente -->
+                <div class="product-item pending">
+                    <div class="product-image">
+                        <img src="images/products/mangues.jpg" alt="Mangues">
+                        <span class="status-badge pending">En attente</span>
+                    </div>
+                    <div class="product-details">
+                        <h3>Mangues Kent</h3>
+                        <p class="product-description">Mangues fraîches de qualité export.</p>
+                        <div class="product-meta">
+                            <span class="product-price">12,000 GNF/kg</span>
+                            <span class="product-stock">Stock: 100 kg</span>
+                        </div>
+                        <div class="product-stats">
+                            <span>👁️ 0 vues</span>
+                            <span>🛒 0 commandes</span>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-edit">Modifier</button>
+                        <button class="btn-delete">Supprimer</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <button class="page-btn" disabled>❮ Précédent</button>
+                <div class="page-numbers">
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                </div>
+                <button class="page-btn">Suivant ❯</button>
+            </div>
+        </section>
+        </section>
+mme p
+co            <!-- Section d'ajout de produit -->
+        <section class="add-product-section" id="add-product-section" hidden>
+            <div class="section-header">
+                <h2>Ajouter un Produit</h2>
+            </div>
+            <form class="product-form">
+                <div class="form-group">
+                    <label for="product-name">Nom du produit*</label>
+                    <input type="text" id="product-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-category">Catégorie*</label>
+                    <select id="product-category" required>
+                        <option value="">Sélectionner une catégorie</option>
+                        <option value="fruits">Fruits</option>
+                        <option value="legumes">Légumes</option>
+                        <option value="cereales">Céréales</option>
+                        <option value="tubercules">Tubercules</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="product-description">Description*</label>
+                    <textarea id="product-description" required></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="product-price">Prix par kg (GNF)*</label>
+                        <input type="number" id="product-price" required min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="product-stock">Stock disponible (kg)*</label>
+                        <input type="number" id="product-stock" required min="0">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="product-images">Images du produit*</label>
+                    <input type="file" id="product-images" accept="image/*" multiple required>
+                    <small>Vous pouvez sélectionner plusieurs images</small>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Enregistrer</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AgruPlus</h4>
+                <p>Connecter les agriculteurs guinéens au monde</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="marketplace.html">Marché</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li>Email: contact@agruplus.com</li>
+                    <li>Tél: +224 XX XX XX XX</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgruPlus. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>

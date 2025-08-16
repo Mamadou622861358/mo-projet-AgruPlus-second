@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - AgruPlus</title>
+    <link rel="stylesheet" href="styles/profile.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html"><h1>AgruPlus</h1></a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="marketplace.html">Marché</a>
+                <a href="products.html">Produits</a>
+                <a href="about.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="user-menu">
+                <div class="user-info">
+                    <img src="images/default-avatar.png" alt="Photo de profil" class="profile-pic">
+                    <span class="username">John Doe</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+        <aside class="profile-sidebar">
+            <nav class="profile-nav">
+                <a href="#profile" class="nav-item active" data-section="profile-section">
+                    <i class="icon">👤</i> Mon Profil
+                </a>
+                <a href="#orders" class="nav-item" data-section="orders-section">
+                    <i class="icon">📦</i> Mes Commandes
+                </a>
+                <a href="#products" class="nav-item" data-section="products-section">
+                    <i class="icon">🌾</i> Mes Produits
+                </a>
+                <a href="#stats" class="nav-item" data-section="stats-section">
+                    <i class="icon">📊</i> Statistiques
+                </a>
+                <a href="#settings" class="nav-item" data-section="settings-section">
+                    <i class="icon">⚙️</i> Paramètres
+                </a>
+            </nav>
+        </aside>
+
+        <div class="profile-content">
+            <!-- Section Profil -->
+            <section id="profile-section" class="content-section active">
+                <h2>Mon Profil</h2>
+                <div class="profile-info">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <img src="images/default-avatar.png" alt="Photo de profil">
+                            <button class="btn-change-avatar">Changer la photo</button>
+                        </div>
+                        <div class="profile-details">
+                            <h3>John Doe</h3>
+                            <p class="user-type">Agriculteur</p>
+                            <p class="user-location">📍 Kindia, Guinée</p>
+                        </div>
+                    </div>
+
+                    <form class="profile-form">
+                        <div class="form-group">
+                            <label for="fullname">Nom complet</label>
+                            <input type="text" id="fullname" value="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" value="john.doe@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" value="+224 621-234567">
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Adresse</label>
+                            <textarea id="address" rows="3">123 Rue Principale, Kindia, Guinée</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="bio">Bio</label>
+                            <textarea id="bio" rows="4">Agriculteur passionné spécialisé dans la culture d'ananas et d'agrumes.</textarea>
+                        </div>
+                        <button type="submit" class="btn-save">Enregistrer les modifications</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Section Sécurité -->
+            <section id="settings-section" class="content-section">
+                <h2>Paramètres de Sécurité</h2>
+                <div class="security-settings">
+                    <form class="password-form">
+                        <div class="form-group">
+                            <label for="current-password">Mot de passe actuel</label>
+                            <input type="password" id="current-password">
+                        </div>
+                        <div class="form-group">
+                            <label for="new-password">Nouveau mot de passe</label>
+                            <input type="password" id="new-password">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm-password">Confirmer le mot de passe</label>
+                            <input type="password" id="confirm-password">
+                        </div>
+                        <button type="submit" class="btn-save">Changer le mot de passe</button>
+                    </form>
+
+                    <div class="notification-settings">
+                        <h3>Notifications</h3>
+                        <div class="notification-options">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                Recevoir des notifications par email
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                Recevoir des notifications SMS
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                Notifications de nouvelles commandes
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                Notifications de messages
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AgruPlus</h4>
+                <p>Connecter les agriculteurs guinéens au monde</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook" title="Suivez-nous sur Facebook">👥 Facebook</a>
+                    <a href="#" aria-label="Twitter" title="Suivez-nous sur Twitter">🐦 Twitter</a>
+                    <a href="#" aria-label="Instagram" title="Suivez-nous sur Instagram">📸 Instagram</a>
+                    <a href="#" aria-label="LinkedIn" title="Suivez-nous sur LinkedIn">💼 LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="marketplace.html">Marché</a></li>
+                    <li><a href="products.html">Produits</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li>📍 Conakry, Guinée</li>
+                    <li>📱 +224 621-234567</li>
+                    <li>📧 contact@agruplus.com</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Légal</h4>
+                <ul>
+                    <li><a href="#">Conditions d'utilisation</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="#">Mentions légales</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgruPlus. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/profile.js"></script>
+</body>
+</html>

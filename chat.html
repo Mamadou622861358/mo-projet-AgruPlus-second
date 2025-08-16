@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - AgroConnect</title>
+    <link rel="stylesheet" href="styles/chat.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.x.x/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.x.x/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.x.x/firebase-firestore.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <h1>AgroConnect</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="marketplace.html">Marché</a>
+                <a href="weather.html">Météo</a>
+                <a href="about.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="user-menu">
+                <a href="profile.html" class="user-info">
+                    <img src="assets/profile-placeholder.jpg" alt="Photo de profil" class="profile-pic">
+                    <span class="username">John Doe</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="chat-container">
+        <aside class="chat-sidebar">
+            <div class="chat-header">
+                <h2>Conversations</h2>
+                <button class="new-chat-btn">
+                    <i class="fas fa-plus"></i> Nouvelle conversation
+                </button>
+            </div>
+            <div class="chat-search">
+                <input type="text" placeholder="Rechercher une conversation..." id="chat-search">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="chat-list">
+                <!-- Les conversations seront ajoutées ici dynamiquement -->
+            </div>
+        </aside>
+
+        <section class="chat-main">
+            <div class="chat-header">
+                <div class="chat-contact-info">
+                    <img src="assets/profile-placeholder.jpg" alt="Contact" class="contact-pic">
+                    <div class="contact-details">
+                        <h3>Nom du contact</h3>
+                        <span class="online-status">En ligne</span>
+                    </div>
+                </div>
+                <div class="chat-actions">
+                    <button class="btn-action">
+                        <i class="fas fa-phone"></i>
+                    </button>
+                    <button class="btn-action">
+                        <i class="fas fa-video"></i>
+                    </button>
+                    <button class="btn-action">
+                        <i class="fas fa-ellipsis-v"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="chat-messages">
+                <!-- Les messages seront ajoutés ici dynamiquement -->
+            </div>
+
+            <div class="chat-input">
+                <button class="btn-attach">
+                    <i class="fas fa-paperclip"></i>
+                </button>
+                <input type="text" placeholder="Écrivez votre message..." id="message-input">
+                <button class="btn-emoji">
+                    <i class="fas fa-smile"></i>
+                </button>
+                <button class="btn-send" id="send-button">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </section>
+
+        <aside class="chat-details">
+            <div class="contact-profile">
+                <img src="assets/profile-placeholder.jpg" alt="Contact" class="profile-pic-large">
+                <h3>Nom du contact</h3>
+                <p class="contact-role">Agriculteur</p>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +224 XX XX XX XX</p>
+                    <p><i class="fas fa-envelope"></i> contact@email.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Conakry, Guinée</p>
+                </div>
+            </div>
+            <div class="shared-media">
+                <h4>Médias partagés</h4>
+                <div class="media-grid">
+                    <!-- Les médias partagés seront ajoutés ici -->
+                </div>
+            </div>
+            <div class="shared-files">
+                <h4>Fichiers partagés</h4>
+                <ul class="files-list">
+                    <!-- Les fichiers partagés seront ajoutés ici -->
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <script src="scripts/chat.js"></script>
+</body>
+</html>

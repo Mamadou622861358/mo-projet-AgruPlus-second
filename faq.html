@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Questions Fréquentes</title>
+    <link rel="stylesheet" href="styles/faq.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-logo">
+                <a href="index.html">AgriConnect</a>
+            </div>
+            <div class="nav-links">
+                <a href="marketplace.html">Marché</a>
+                <a href="weather.html">Météo</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html">Connexion</a>
+                <a href="register.html" class="register-btn">Inscription</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="faq-container">
+        <section class="faq-header">
+            <h1>Questions Fréquentes</h1>
+            <p>Trouvez rapidement des réponses à vos questions</p>
+            <div class="search-container">
+                <input type="text" id="faq-search" placeholder="Rechercher une question...">
+            </div>
+        </section>
+
+        <section class="faq-categories">
+            <button class="category-btn active" data-category="all">Toutes les questions</button>
+            <button class="category-btn" data-category="general">Général</button>
+            <button class="category-btn" data-category="account">Compte</button>
+            <button class="category-btn" data-category="marketplace">Marché</button>
+            <button class="category-btn" data-category="payment">Paiement</button>
+        </section>
+
+        <section class="faq-content">
+            <div class="faq-group" data-category="general">
+                <h2>Questions Générales</h2>
+                <div class="faq-item">
+                    <div class="faq-question">Qu'est-ce qu'AgriConnect ?</div>
+                    <div class="faq-answer">
+                        AgriConnect est une plateforme qui connecte les agriculteurs directement aux acheteurs, facilitant la vente de produits agricoles locaux et durables.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Comment fonctionne la plateforme ?</div>
+                    <div class="faq-answer">
+                        Les agriculteurs peuvent créer un profil, lister leurs produits et gérer leurs ventes. Les acheteurs peuvent parcourir les produits, contacter les vendeurs et effectuer des achats en ligne.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-group" data-category="account">
+                <h2>Compte et Inscription</h2>
+                <div class="faq-item">
+                    <div class="faq-question">Comment créer un compte ?</div>
+                    <div class="faq-answer">
+                        Cliquez sur "Inscription", choisissez votre type de compte (agriculteur ou acheteur), remplissez le formulaire avec vos informations et validez votre email.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Comment modifier mes informations ?</div>
+                    <div class="faq-answer">
+                        Connectez-vous à votre compte, accédez à votre profil et cliquez sur "Modifier le profil" pour mettre à jour vos informations.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-group" data-category="marketplace">
+                <h2>Marché et Produits</h2>
+                <div class="faq-item">
+                    <div class="faq-question">Comment vendre mes produits ?</div>
+                    <div class="faq-answer">
+                        Une fois connecté en tant qu'agriculteur, accédez à votre tableau de bord et cliquez sur "Ajouter un produit". Remplissez les détails du produit et publiez-le.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Comment contacter un vendeur ?</div>
+                    <div class="faq-answer">
+                        Sur la page d'un produit, cliquez sur "Contacter le vendeur" pour ouvrir une conversation via notre système de messagerie intégré.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-group" data-category="payment">
+                <h2>Paiement et Sécurité</h2>
+                <div class="faq-item">
+                    <div class="faq-question">Quels moyens de paiement acceptez-vous ?</div>
+                    <div class="faq-answer">
+                        Nous acceptons les cartes bancaires, les virements bancaires et les paiements mobiles sécurisés.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Comment sont protégées mes données ?</div>
+                    <div class="faq-answer">
+                        Nous utilisons un cryptage SSL pour protéger vos données personnelles et transactions. Consultez notre politique de confidentialité pour plus de détails.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-support">
+            <h2>Vous n'avez pas trouvé de réponse ?</h2>
+            <p>Notre équipe support est là pour vous aider</p>
+            <a href="contact.html" class="support-btn">Contacter le support</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>À propos</h3>
+                <a href="about.html">Notre histoire</a>
+                <a href="contact.html">Nous contacter</a>
+            </div>
+            <div class="footer-section">
+                <h3>Légal</h3>
+                <a href="terms.html">Conditions d'utilisation</a>
+                <a href="privacy.html">Politique de confidentialité</a>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AgriConnect. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/faq.js"></script>
+    <script src="scripts/navigation.js"></script>
+</body>
+</html>
